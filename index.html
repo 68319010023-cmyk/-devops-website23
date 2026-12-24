@@ -3,39 +3,44 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>แผนกวิชาเทคโนโลยีสารสนเทศ</title>
+  <title>แผนกวิชาเทคโนโลยีสารสนเทศ | วิทยาลัยอาชีวศึกษาสิงห์บุรี</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
+
+  <!-- ส่วนหัวเว็บไซต์ (Hero Section) -->
   <header class="hero">
-    <div class="logo-badge">IT</div>
-    <h1>แผนกวิชาเทคโนโลยีสารสนเทศ</h1>
-    <p>สร้างสรรค์เทคโนโลยี พัฒนานวัตกรรม</p>
-    <a href="#about" class="btn">รู้จักแผนกวิชา</a>
+    <div class="hero-content">
+      <div class="logo-badge">IT</div>
+      <p class="welcome-text">ยินดีต้อนรับสู่แผนกวิชาเทคโนโลยีสารสนเทศ</p>
+      <h1>แผนกวิชาเทคโนโลยีสารสนเทศ</h1>
+      <p class="subtitle">สร้างสรรค์เทคโนโลยี พัฒนานวัตกรรม ก้าวทันโลกดิจิทัล</p>
+      <a href="#about" class="btn">รู้จักแผนกวิชา</a>
+    </div>
   </header>
 
+  <!-- ส่วนเกี่ยวกับแผนกวิชา (About Section) -->
   <section id="about" class="section">
-    <h2>เกี่ยวกับแผนกวิชา</h2>
-    <p>มุ่งพัฒนาผู้เรียนให้มีทักษะด้านเทคโนโลยีดิจิทัล สามารถประยุกต์ใช้เทคโนโลยีในการทำงาน และสร้างสรรค์นวัตกรรมได้อย่างมีประสิทธิภาพ</p>
-  </section>
-
-  <section id="courses" class="section section-light">
-    <h2>หลักสูตรที่เปิดสอน</h2>
-    <div class="course-grid">
-      <div class="card">
-        <h3>เทคโนโลยีสารสนเทศ</h3>
-        <p>เรียนรู้การเขียนโปรแกรม การพัฒนาเว็บไซต์ ฐานข้อมูล และระบบสารสนเทศ</p>
-      </div>
-      <div class="card">
-        <h3>เทคโนโลยีธุรกิจดิจิทัล</h3>
-        <p>เรียนรู้เทคโนโลยีดิจิทัล การประยุกต์ใช้ซอฟต์แวร์ และการบริหารธุรกิจยุคใหม่</p>
-      </div>
+    <div class="container">
+      <h2>เกี่ยวกับแผนกวิชา</h2>
+      <div class="divider"></div>
+      <p class="about-desc">
+        มุ่งพัฒนาผู้เรียนให้มีความรู้และทักษะด้านเทคโนโลยีสารสนเทศและเทคโนโลยีดิจิทัล
+        สามารถประยุกต์ใช้เทคโนโลยีในการทำงาน และสร้างสรรค์นวัตกรรมได้อย่างมีประสิทธิภาพ
+      </p>
     </div>
   </section>
 
-  <footer class="footer">
-    <p><strong>แผนกวิชาเทคโนโลยีสารสนเทศ</strong></p>
-    <p>วิทยาลัยอาชีวศึกษาสิงห์บุรี</p>
-  </footer>
-</body>
-</html>
+  <!-- ส่วนหลักสูตรที่เปิดสอน (Courses Section) -->
+  <section id="courses" class="section section-light">
+    <div class="container">
+      <h2>หลักสูตรที่เปิดสอน</h2>
+      <div class="divider"></div>
+      <div class="course-grid">
+        <div class="card">
+          <div class="icon-box">💻</div>
+          <h3>เทคโนโลยีสารสนเทศ</h3>
+          <p>เรียนรู้การเขียนโปรแกรม การพัฒนา
