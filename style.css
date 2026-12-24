@@ -17,7 +17,6 @@ body {
   padding: 0 24px;
 }
 
-/* Hero Section */
 .hero {
   background: radial-gradient(circle at top right, #4f46e5, #2e1065 55%, #0f172a 100%);
   color: #ffffff;
@@ -107,7 +106,6 @@ body {
   font-size: 0.85rem;
 }
 
-/* Sections */
 .section {
   padding: 70px 0;
 }
@@ -130,7 +128,6 @@ h2 {
   margin-bottom: 32px;
 }
 
-/* About Box */
 .about-box {
   display: flex;
   align-items: center;
@@ -176,7 +173,6 @@ h2 {
   font-weight: 500;
 }
 
-/* Courses */
 .course-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
@@ -234,7 +230,6 @@ h2 {
   color: #4f46e5;
 }
 
-/* Footer */
 .footer {
   background: #0f172a;
   color: #cbd5e1;
